@@ -57,3 +57,17 @@ jobs:
         with:
           PROJECT_FILE_PATH: src/Analyzers/Throwaway.CodeAnalysis.Analyzers/Throwaway.CodeAnalysis.Analyzers.csproj
           NUGET_KEY: ${{secrets.NUGET_API_KEY }}
+
+      - name: Publish Throwaway.TestHelpers
+        id: publish_testhelpers_nuget
+        uses: alirezanet/publish-nuget@v3.1.0
+        with:
+          PROJECT_FILE_PATH: src/Testing/Throwaway.TestHelpers/Throwaway.TestHelpers.csproj
+          NUGET_KEY: ${{secrets.NUGET_API_KEY }}
+
+      - name: Publish Throwaway.TestHelpers.FluentAssertions
+        id: publish_testhelpers_fa_nuget
+        uses: alirezanet/publish-nuget@v3.1.0
+        with:
+          PROJECT_FILE_PATH: src/Testing/Throwaway.TestHelpers.FluentAssertions/Throwaway.TestHelpers.FluentAssertions.csproj
+          NUGET_KEY: ${{secrets.NUGET_API_KEY }}

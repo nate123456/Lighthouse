@@ -6,6 +6,21 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <PropertyGroup>
+    <PackageId>Throwaway.TestHelpers.FluentAssertions</PackageId>
+    <Version>1.0.0</Version>
+    <PackageVersion>1.0.0</PackageVersion>
+    <Title>Throwaway Test Helpers for FluentAssertions</Title>
+    <Description>FluentAssertions extensions for the Throwaway Result pattern library</Description>
+    <PackageTags>result;testing;fluentassertions;helpers</PackageTags>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../../README.md" Pack="true" PackagePath="\" Visible="false"/>
+  </ItemGroup>
+
   <ItemGroup>
     <ProjectReference Include="..\Throwaway.TestHelpers\Throwaway.TestHelpers.csproj" />
     <PackageReference Include="FluentAssertions" Version="8.6.0" />

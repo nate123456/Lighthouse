@@ -17,7 +17,12 @@
         <Title>Throwaway Common Library</Title>
         <Description>A standalone Result pattern library for Throwaway applications</Description>
         <PackageTags>result;error-handling;functional;pattern</PackageTags>
-        <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
     </PropertyGroup>
+
+    <ItemGroup>
+        <None Include="../../../README.md" Pack="true" PackagePath="\" Visible="false"/>
+    </ItemGroup>
 
 </Project>

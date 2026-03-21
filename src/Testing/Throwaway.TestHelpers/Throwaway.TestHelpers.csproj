@@ -7,6 +7,21 @@
         <NoWarn>$(NoWarn);THR0001;THR0002;THR0004;THR0006;CS8603</NoWarn>
     </PropertyGroup>
 
+    <PropertyGroup>
+        <PackageId>Throwaway.TestHelpers</PackageId>
+        <Version>1.0.0</Version>
+        <PackageVersion>1.0.0</PackageVersion>
+        <Title>Throwaway Test Helpers</Title>
+        <Description>Test helper utilities for the Throwaway Result pattern library</Description>
+        <PackageTags>result;testing;helpers</PackageTags>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <None Include="../../../README.md" Pack="true" PackagePath="\" Visible="false"/>
+    </ItemGroup>
+
     <ItemGroup>
         <ProjectReference Include="../../Core/Throwaway.Core/Throwaway.Core.csproj"/>
     </ItemGroup>
