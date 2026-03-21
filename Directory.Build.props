@@ -18,5 +18,16 @@
     <RepositoryUrl>https://github.com/sansiquay/throwaway</RepositoryUrl>
     <PackageProjectUrl>https://github.com/sansiquay/throwaway</PackageProjectUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
+
+    <!-- SourceLink & deterministic builds -->
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <RepositoryType>git</RepositoryType>
   </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="8.0.0" PrivateAssets="All" />
+  </ItemGroup>
 </Project>
