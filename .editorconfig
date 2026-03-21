@@ -1,0 +1,160 @@
+[*]
+
+# ReSharper properties
+resharper_autodetect_indent_settings = true
+resharper_blank_lines_around_single_line_invocable = 0
+resharper_constructor_or_destructor_body = expression_body
+resharper_csharp_blank_lines_around_single_line_invocable = 0
+resharper_csharp_max_line_length = 150
+resharper_csharp_wrap_after_invocation_lpar = true
+resharper_csharp_wrap_arguments_style = chop_if_long
+resharper_formatter_off_tag = @formatter:off
+resharper_formatter_on_tag = @formatter:on
+resharper_formatter_tags_enabled = true
+resharper_instance_members_qualify_declared_in = base_class
+resharper_method_or_operator_body = expression_body
+resharper_no_indent_inside_if_element_longer_than = 2147483647
+resharper_place_expr_method_on_single_line = true
+resharper_place_simple_embedded_statement_on_same_line = true
+resharper_use_indent_from_vs = false
+resharper_wrap_parameters_style = wrap_if_long
+
+# Microsoft .NET properties
+csharp_new_line_before_members_in_object_initializers = false
+csharp_preferred_modifier_order = public, sealed, protected, internal, file, new, private, abstract, virtual, static, readonly, override, extern, unsafe, volatile, async, required:suggestion
+csharp_style_expression_bodied_accessors = true:suggestion
+csharp_style_expression_bodied_constructors = true:none
+csharp_style_expression_bodied_methods = true:none
+csharp_style_expression_bodied_properties = true:suggestion
+csharp_style_prefer_utf8_string_literals = true:suggestion
+csharp_style_var_elsewhere = true:suggestion
+csharp_style_var_for_built_in_types = true:suggestion
+csharp_style_var_when_type_is_apparent = true:suggestion
+dotnet_naming_rule.unity_serialized_field_rule.import_to_resharper = True
+dotnet_naming_rule.unity_serialized_field_rule.resharper_description = Unity serialized field
+dotnet_naming_rule.unity_serialized_field_rule.resharper_guid = 5f0fdb63-c892-4d2c-9324-15c80b22a7ef
+dotnet_naming_rule.unity_serialized_field_rule.severity = warning
+dotnet_naming_rule.unity_serialized_field_rule.style = lower_camel_case_style
+dotnet_naming_rule.unity_serialized_field_rule.symbols = unity_serialized_field_symbols
+dotnet_naming_style.lower_camel_case_style.capitalization = camel_case
+dotnet_naming_symbols.unity_serialized_field_symbols.applicable_accessibilities = *
+dotnet_naming_symbols.unity_serialized_field_symbols.applicable_kinds =
+dotnet_naming_symbols.unity_serialized_field_symbols.resharper_applicable_kinds = unity_serialised_field
+dotnet_naming_symbols.unity_serialized_field_symbols.resharper_required_modifiers = instance
+dotnet_style_parentheses_in_arithmetic_binary_operators = never_if_unnecessary:none
+dotnet_style_parentheses_in_other_binary_operators = always_for_clarity:none
+dotnet_style_parentheses_in_relational_binary_operators = never_if_unnecessary:none
+dotnet_style_predefined_type_for_locals_parameters_members = true:suggestion
+dotnet_style_predefined_type_for_member_access = true:suggestion
+dotnet_style_qualification_for_event = false:suggestion
+dotnet_style_qualification_for_field = false:suggestion
+dotnet_style_qualification_for_method = false:suggestion
+dotnet_style_qualification_for_property = false:suggestion
+dotnet_style_require_accessibility_modifiers = for_non_interface_members:suggestion
+dotnet_diagnostic.RS2000.severity = none
+dotnet_diagnostic.RS2001.severity = none
+dotnet_diagnostic.RS2007.severity = none
+
+# ReSharper inspection severities
+resharper_arrange_redundant_parentheses_highlighting = hint
+resharper_arrange_this_qualifier_highlighting = hint
+resharper_arrange_type_member_modifiers_highlighting = hint
+resharper_arrange_type_modifiers_highlighting = hint
+resharper_built_in_type_reference_style_for_member_access_highlighting = hint
+resharper_built_in_type_reference_style_highlighting = hint
+resharper_convert_to_primary_constructor_highlighting = none
+resharper_mvc_action_not_resolved_highlighting = warning
+resharper_mvc_area_not_resolved_highlighting = warning
+resharper_mvc_controller_not_resolved_highlighting = warning
+resharper_mvc_masterpage_not_resolved_highlighting = warning
+resharper_mvc_partial_view_not_resolved_highlighting = warning
+resharper_mvc_template_not_resolved_highlighting = warning
+resharper_mvc_view_component_not_resolved_highlighting = warning
+resharper_mvc_view_component_view_not_resolved_highlighting = warning
+resharper_mvc_view_not_resolved_highlighting = warning
+resharper_razor_assembly_not_resolved_highlighting = warning
+resharper_redundant_base_qualifier_highlighting = warning
+resharper_suggest_var_or_type_built_in_types_highlighting = hint
+resharper_suggest_var_or_type_elsewhere_highlighting = hint
+resharper_suggest_var_or_type_simple_types_highlighting = hint
+resharper_web_config_module_not_resolved_highlighting = warning
+resharper_web_config_type_not_resolved_highlighting = warning
+resharper_web_config_wrong_module_highlighting = warning
+
+# Throwaway Result Pattern Analyzer Rules
+dotnet_diagnostic.THR0001.severity = error # Result.Value accessed without checking IsSuccess
+dotnet_diagnostic.THR0002.severity = error # Result.Error accessed on successful result  
+dotnet_diagnostic.THR0003.severity = warning # Result returned from method not handled
+dotnet_diagnostic.THR0004.severity = error # Result.Value is null but IsSuccess is true
+dotnet_diagnostic.THR0005.severity = warning # Async method contains blocking synchronous call
+dotnet_diagnostic.THR0006.severity = suggestion # Consider using Result.Bind for chaining operations
+dotnet_diagnostic.THR0007.severity = suggestion # Consider using Result.Map for transformations  
+dotnet_diagnostic.THR0008.severity = warning # Result pattern method called with potential null argument
+
+# Throwaway Functional Pattern Analyzer Rules
+dotnet_diagnostic.THR0020.severity = suggestion # Consider using Match() for cleaner Result handling
+dotnet_diagnostic.THR0021.severity = suggestion # Controller action should use Match() for Result to ActionResult mapping
+dotnet_diagnostic.THR0022.severity = suggestion # Nested Result handling can be flattened with Bind() and Match()
+dotnet_diagnostic.THR0023.severity = suggestion # Consider using Bind() instead of nested Result checks
+dotnet_diagnostic.THR0024.severity = suggestion # Consider using Map() for simple Result transformations
+dotnet_diagnostic.THR0025.severity = suggestion # Consider using Tap() for side effects without changing Result value
+dotnet_diagnostic.THR0026.severity = suggestion # Consider using Ensure() for conditional validation
+dotnet_diagnostic.THR0330.severity = warning # Guard bind/tap balance
+dotnet_diagnostic.THR0331.severity = warning # Guard map/bind balance
+dotnet_diagnostic.THR0341.severity = warning # Sequential Task<Result> awaiting
+
+# Test Code Specific Overrides  
+# Test projects can deliberately use unsafe patterns to verify analyzer detection
+
+[**Tests/**/*.cs]
+# Test code deliberately uses unsafe patterns to verify analyzers work correctly
+dotnet_diagnostic.THR0001.severity = none # Test code tests unsafe access patterns
+dotnet_diagnostic.THR0002.severity = none # Test code tests unsafe access patterns
+dotnet_diagnostic.THR0003.severity = none # Test code tests unhandled Result patterns
+dotnet_diagnostic.THR0004.severity = none # Test code tests invalid Result states
+dotnet_diagnostic.THR0005.severity = none # Test code may use blocking calls for testing
+dotnet_diagnostic.THR0001.severity = none # Test code tests unhandled Result patterns
+
+# Suppress functional pattern suggestions in test code - tests focus on specific patterns
+dotnet_diagnostic.THR0020.severity = none # Test code uses explicit patterns for clarity
+dotnet_diagnostic.THR0021.severity = none # Test code uses explicit patterns for clarity
+dotnet_diagnostic.THR0022.severity = none # Test code uses explicit patterns for clarity
+dotnet_diagnostic.THR0023.severity = none # Test code uses explicit patterns for clarity
+dotnet_diagnostic.THR0024.severity = none # Test code uses explicit patterns for clarity
+dotnet_diagnostic.THR0025.severity = none # Test code uses explicit patterns for clarity
+dotnet_diagnostic.THR0026.severity = none # Test code uses explicit patterns for clarity
+
+[**Test/**/*.cs]
+# Alternative test folder naming pattern
+dotnet_diagnostic.THR0001.severity = none
+dotnet_diagnostic.THR0002.severity = none
+dotnet_diagnostic.THR0003.severity = none
+dotnet_diagnostic.THR0004.severity = none
+dotnet_diagnostic.THR0005.severity = none
+dotnet_diagnostic.THR0001.severity = none
+dotnet_diagnostic.THR0020.severity = none
+dotnet_diagnostic.THR0021.severity = none
+dotnet_diagnostic.THR0022.severity = none
+dotnet_diagnostic.THR0023.severity = none
+dotnet_diagnostic.THR0024.severity = none
+dotnet_diagnostic.THR0025.severity = none
+dotnet_diagnostic.THR0026.severity = none
+
+[**TestHelpers/**/*.cs]
+# Test helper projects provide utilities for unsafe access patterns in tests
+dotnet_diagnostic.THR0001.severity = none # TestHelpers intentionally provide unsafe access methods
+dotnet_diagnostic.THR0002.severity = none # TestHelpers intentionally provide unsafe access methods
+dotnet_diagnostic.THR0003.severity = none # TestHelpers may return unhandled Results
+dotnet_diagnostic.THR0004.severity = none # TestHelpers need to use null-forgiving operators
+dotnet_diagnostic.THR0005.severity = none # TestHelpers may use blocking calls
+dotnet_diagnostic.THR0001.severity = none # TestHelpers intentionally provide unsafe access patterns
+dotnet_diagnostic.THR0004.severity = none # TestHelpers need to use null-forgiving operators for purpose
+dotnet_diagnostic.THR0006.severity = none # TestHelpers intentionally bypass Result patterns
+
+# Application Code - Full analyzer enforcement
+# These rules apply to business logic code where unsafe patterns should be flagged
+
+[*.{appxmanifest,asax,ascx,aspx,axaml,blockshader,build,c,c++,c++m,cc,ccm,cginc,compute,cp,cpp,cppm,cs,cshtml,cu,cuh,cxx,cxxm,dtd,fs,fsi,fsscript,fsx,fx,fxh,h,h++,hh,hlsl,hlsli,hlslinc,hp,hpp,hxx,icc,inc,inl,ino,ipp,ixx,master,ml,mli,mpp,mq4,mq5,mqh,mxx,nuspec,paml,razor,resw,resx,shader,shaderFoundry,skin,tcc,tpp,urtshader,usf,ush,uxml,vb,xaml,xamlx,xoml,xsd}]
+indent_style = space
+indent_size = 4
+tab_width = 4

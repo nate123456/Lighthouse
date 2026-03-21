@@ -1,0 +1,31 @@
+name: CI Pull Request
+
+on:
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    name: build & test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Restore dependencies
+        run: dotnet restore Throwaway.sln
+
+      - name: Build solution
+        run: dotnet build Throwaway.sln --configuration Release --no-restore
+
+      - name: Run tests
+        run: dotnet test Throwaway.sln --configuration Release --no-build --no-restore --verbosity normal
+        timeout-minutes: 10

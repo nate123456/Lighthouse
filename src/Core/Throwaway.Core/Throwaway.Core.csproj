@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>$(ThrowawayTargetFramework)</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <LangVersion>latest</LangVersion>
+        <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+        <WarningsAsErrors/>
+        <WarningsNotAsErrors>CS1591</WarningsNotAsErrors>
+    </PropertyGroup>
+
+    <PropertyGroup>
+        <PackageId>Throwaway.Core</PackageId>
+        <Title>Throwaway Common Library</Title>
+        <Description>A standalone Result pattern library for Throwaway applications</Description>
+        <PackageTags>result;error-handling;functional;pattern</PackageTags>
+        <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+    </PropertyGroup>
+
+</Project>

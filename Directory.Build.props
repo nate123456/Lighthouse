@@ -1,0 +1,25 @@
+<Project>
+  <PropertyGroup>
+    <!-- Shared target framework for throwaway solution -->
+    <ThrowawayTargetFramework>net10.0</ThrowawayTargetFramework>
+    <TargetFramework Condition="'$(TargetFramework)' == ''">$(ThrowawayTargetFramework)</TargetFramework>
+
+    <!-- NuGet Package Versioning -->
+    <!-- Set version in CI or override locally with /p:Version=1.0.0 -->
+    <Version Condition="'$(Version)' == ''">1.0.0</Version>
+    <AssemblyVersion>$(Version)</AssemblyVersion>
+    <FileVersion>$(Version)</FileVersion>
+
+    <!-- Package metadata -->
+    <Authors>Nathan of Sansiquay</Authors>
+    <Company>Sansiquay</Company>
+    <Product>Throwaway</Product>
+    <Copyright>© 2025 Sansiquay</Copyright>
+    <RepositoryUrl>https://github.com/sansiquay/throwaway</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/sansiquay/throwaway</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
+    <RequireLicenseAcceptance>true</RequireLicenseAcceptance>
+  </PropertyGroup>
+</Project>
