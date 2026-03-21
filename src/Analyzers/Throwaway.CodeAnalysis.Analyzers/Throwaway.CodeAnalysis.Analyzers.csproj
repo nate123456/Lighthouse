@@ -15,6 +15,8 @@
 
         <!-- Package metadata -->
         <PackageId>Throwaway.CodeAnalysis.Analyzers</PackageId>
+        <Version>1.0.0</Version>
+        <PackageVersion>1.0.0</PackageVersion>
         <Title>Throwaway Roslyn Analyzers</Title>
         <Description>Roslyn analyzers and code fixes for idiomatic Throwaway Result patterns</Description>
         <PackageTags>roslyn;analyzers;code-fix;result;error-handling</PackageTags>

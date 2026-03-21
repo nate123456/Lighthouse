@@ -17,9 +17,7 @@
     <Copyright>© 2025 Sansiquay</Copyright>
     <RepositoryUrl>https://github.com/sansiquay/throwaway</RepositoryUrl>
     <PackageProjectUrl>https://github.com/sansiquay/throwaway</PackageProjectUrl>
-    <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <PackageLicenseFile>LICENSE</PackageLicenseFile>
-    <RequireLicenseAcceptance>true</RequireLicenseAcceptance>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
   </PropertyGroup>
 </Project>

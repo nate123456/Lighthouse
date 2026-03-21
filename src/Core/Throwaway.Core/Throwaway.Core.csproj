@@ -12,6 +12,8 @@
 
     <PropertyGroup>
         <PackageId>Throwaway.Core</PackageId>
+        <Version>1.0.0</Version>
+        <PackageVersion>1.0.0</PackageVersion>
         <Title>Throwaway Common Library</Title>
         <Description>A standalone Result pattern library for Throwaway applications</Description>
         <PackageTags>result;error-handling;functional;pattern</PackageTags>
